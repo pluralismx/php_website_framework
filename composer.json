@@ -1,0 +1,15 @@
+{
+    "name": "pluralis/website",
+    "description": "Standar php website",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Pluralis\\Website\\": "src/"
+        }
+    },
+    "minimum-stability": "dev",
+    "require": {
+        "google/recaptcha": "^1.3@dev",
+      "ext-pdo": "*"
+    }
+}
